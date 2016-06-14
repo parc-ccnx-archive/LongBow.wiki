@@ -18,7 +18,7 @@ pre- and post-conditions that detect inconsistencies and unexpected results
 in your programs in order to find bugs and design deficiencies in the code
 during development rather than waiting for others to find your bugs for you.
 
-* [Set Up and Installation](setup)
+* [Set Up and Installation](Set-Up-and-Installation)
 * [Programming with Assertions](assertions)
 * [Unit Testing](nit-testing)  
 * [Compiling and Compiler Support](compiler)
