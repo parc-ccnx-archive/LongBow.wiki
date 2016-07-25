@@ -1,3 +1,5 @@
+Glenn Scott - PARC Computing Science Laboratory
+
 # Overview
 
 LongBow is software to help you write better C programs. It provides:
